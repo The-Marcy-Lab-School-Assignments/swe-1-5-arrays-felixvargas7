@@ -84,7 +84,7 @@ Write a function `addToFrontOrBack()` that takes 3 args: an array `arr`, a value
 The function should mutate the array and return nothing.
 
 ### Question 2: reverseString() - PURE
-Write a function `reverseString()` that takes a `string` argument. The function should return a reversed version of the `string`. Will this function modify the original string in any way? Food for thought.
+Write a function `reverseString()` that takes a `string` argument. The function should return a reversed version of the `string`. Will this function modify the original string in any way? Food for thought. 
 
 Before you go crazy with loops or anything, check out these three methods which can be combined to reverse a string:
  - [`String.split()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
